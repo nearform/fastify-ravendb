@@ -73,7 +73,7 @@
     "prettier": "^3.4.2",
     "ravendb": "^7.0.0",
     "sinon": "^22.1.0",
-    "tstyche": "^7.1.0",
+    "tstyche": "^8.0.0",
     "typescript": "^7.0.2"
   },
   "lint-staged": {
